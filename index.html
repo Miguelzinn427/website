@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha web completa</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <a href="index.html">
+            <img src="imagens/logo.png" alt="Logo da Clínica Vida Plena" class="logo">
+        </a>
+        <div class="header-text">
+            <h1>Clínica Vida Plena </h1>
+            <p>Cuidando do seu bem-estar, hoje e sempre</p>
+        </div>
+    </header>
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="">Sobre Nós</a></li>
+            <li><a href="">Equipe</a></li>
+            <li><a href="">Serviços</a></li>
+        </ul>
+    </nav>
+    <div class="main-container">
+        <main class="main-content">
+            <h2>Clínica Vida Plena: Cuidando do seu bem-estar, hoje e sempre.</h2>
+            <p>A Clínica Vida Plena nasceu em 1995 de um ideal simples, mas poderoso: a saúde não é apenas a ausência de
+                doença, mas a totalidade do bem-estar físico, mental e emocional. Fundada por um grupo de profissionais
+                visionários que compartilhavam a frustração com o atendimento impessoal e fragmentado, nossa instituição
+                foi concebida para ser um farol de cuidado integrado e compassivo.
+
+                Nossa história começou em um pequeno edifício, onde a empatia era o nosso principal recurso. Com o
+                tempo, crescemos, mas nossos valores fundamentais permaneceram inalterados. Investimos em tecnologia de
+                ponta, equipamentos diagnósticos de última geração e em uma equipe de especialistas de diversas áreas,
+                mas sempre com a consciência de que o verdadeiro tratamento começa com a escuta e o respeito ao
+                indivíduo.
+
+                Hoje, a Clínica Vida Plena é um centro de referência em atendimento de saúde, onde cada detalhe, da
+                arquitetura do nosso lobby até o sorriso do nosso recepcionista, foi planejado para que você se sinta
+                acolhido. Existimos para ser seu parceiro em cada etapa da sua jornada de saúde, oferecendo desde a
+                prevenção e o diagnóstico precoce até o tratamento de alta complexidade. Acreditamos que, ao cuidarmos
+                de você por completo, estamos construindo não apenas um hospital, mas uma comunidade mais saudável e
+                feliz.</p>
+            <img src="imagens/vp.png" alt="Uma recepcionista conversa com um paciente na receção de uma clínica.">
+        </main>
+        <aside class="sidebar">
+            <form action="registo">
+                <fieldset>
+                    <legend> Regista-te:</legend>
+                    <label for="nome">Nome*</label>
+                    <input type="text" name="nome" id="nome" placeholder="Digite o seu nome" required>
+                    <label for="apelido">Apelido*</label>
+                    <input type="text" name="apelido" id="apelido" placeholder="Digite o seu apelido" required>
+
+                    <div class="sexo">
+                        <label>Sexo*</label>
+                        <input type="radio" name="sexo" id="masculino" value="masculino" required>
+                        <label for="masculino">Masculino</label>
+                        <input type="radio" name="sexo" id="feminino" value="feminino" required>
+                        <label for="feminio">Feminino</label>
+                    </div>
+
+                    <label for="nascimento">Nascimento*</label>
+                    <input type="text" name="nascimento" id="nascimento" placeholder="dd/mm/aaaa">
+
+                    <label for="email">Email*</label>
+                    <input type="email" name="email" id="email" placeholder="Digite o seu email">
+
+                    <label for="telemovel">Telemóvel*</label>
+                    <input type="tel" name="telemovel" id="telemovel" placeholder="Ex: 912345678">
+
+                    <div class="checkbox-area">
+                        <input type="checkbox" name="paciente" id="paciente">
+                        <label for="paciente">Sou paciente da clínica Vida Plena</label>
+                    </div>
+                    <input type="submit" value="Registar">
+
+                </fieldset>
+            </form>
+        </aside>
+    </div>
+    <section class="banner">
+    </section>
+    <section class="blocos-iguais">
+        <div class="bloco">
+            <h3>Equipe de Especialistas</h3>
+            <img src="imagens/b1.png"
+                alt="Equipe diversificada de profissionais de saúde, incluindo médicos e enfermeiros, em um ambiente de clínica.">
+            <p>Nossa equipe multidisciplinar é formada por profissionais dedicados e altamente qualificados, prontos
+                para oferecer o melhor em cuidado especializado</p>
+        </div>
+        <div class="bloco">
+            <h3>Tecnologia de Ponta</h3>
+            <img src="imagens/b2.png" alt="Médico e paciente interagindo com um equipamento de diagnóstico avançado em uma sala de exame.">
+            <p>Utilizamos equipamentos de última geração para diagnósticos precisos e tratamentos inovadores, garantindo
+                os melhores resultados para a sua saúde</p>
+        </div>
+        <div class="bloco">
+            <h3>Cuidado Humanizado</h3>
+            <img src="imagens/b3.png" alt="Médico segurando a mão de um paciente idoso, demonstrando cuidado e empatia.">
+            <p>No coração da nossa clínica está o compromisso com o bem-estar e o acolhimento. Cuidamos de cada paciente
+                com empatia, respeito e atenção total</p>
+        </div>
+    </section>
+    <section class="section-grande">
+    </section>
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-text">
+                <h3>Clínica Vida Plena</h3>
+                <p> <strong>Endereço:</strong> Rua da Saúde, 123 - Lisboa, Portugal</p>
+                <p><strong> Telefone: </strong> +351 912 345 678</p>
+                <p>
+                    <strong>Email:</strong>
+                    <a href="mailto:contato@clinicavidaplena.com">contato@clinicavidaplena.com</a>
+                </p>
+            </div>
+            <div class="social-media">
+                <ul>
+                    <li><a href="instagram"><i class="fa-brands fa-instagram"></i></a></li>
+                    <li><a href="facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+                    <li><a href="x"><i class="fa-brands fa-x-twitter"></i></a></li>
+                </ul>
+
+            </div>
+    </footer>
+</body>
+
+</html>
